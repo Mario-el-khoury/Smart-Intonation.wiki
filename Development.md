@@ -20,4 +20,19 @@ List of Simple Git commands and what they do...
 
 9- git pull : updates the local repository to the state of the remote
 
+# Test Page
+
+    Hello this a test blockquote
+
+    hello
+    goodbye
+
+    hi
+    hi
+c++ test:
+
+for(int i=0; i<10; i++){
+   printf("hello world");
+}
+
 
