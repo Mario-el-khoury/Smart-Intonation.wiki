@@ -1,1 +1,1 @@
-Smart Intonation YouTube page:
+Smart Intonation YouTube page: https://www.youtube.com/channel/UCLF5YnaRpRm0oMdEWnp-TTw
